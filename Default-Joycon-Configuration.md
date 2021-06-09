@@ -1,5 +1,3 @@
-# Default Joycon Configuration
-
 This page describes the included joycon configuration found in the `configs/joycons/joycon_keyboard.json` file. Note that to use joycons, you must install [dkms-hid-nintendo](https://github.com/nicman23/dkms-hid-nintendo) as well as [joycond](https://github.com/DanielOgorchock/joycond).
 
 ## Input aliases
